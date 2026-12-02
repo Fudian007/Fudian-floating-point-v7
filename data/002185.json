@@ -2,17 +2,8 @@
   "code": "002185",
   "name": "华天科技",
   "source": "Tencent K-line / a-stock-data compatible route",
-  "updated": "2026-11-30T21:36:16.241244+00:00",
+  "updated": "2026-12-02T06:01:43.708282+00:00",
   "data": [
-    {
-      "date": "2024-10-25",
-      "open": 10.67,
-      "close": 10.78,
-      "high": 10.79,
-      "low": 10.55,
-      "volume": 1083109.0,
-      "source": "Tencent K-line / a-stock-data compatible route"
-    },
     {
       "date": "2024-10-28",
       "open": 10.82,
@@ -4503,6 +4494,24 @@
       "low": 13.89,
       "volume": 3321861.0,
       "source": "Tencent K-line / a-stock-data compatible route"
+    },
+    {
+      "date": "2026-12-01",
+      "open": 14.63,
+      "close": 14.55,
+      "high": 14.97,
+      "low": 14.47,
+      "volume": 2172743.0,
+      "source": "Tencent K-line / a-stock-data compatible route"
+    },
+    {
+      "date": "2026-12-02",
+      "open": 14.71,
+      "close": 15.08,
+      "high": 15.25,
+      "low": 14.56,
+      "volume": 1911983.0,
+      "source": "Tencent K-line / a-stock-data compatible route"
     }
   ],
   "weekly": [
@@ -6838,25 +6847,16 @@
       "source": "Tencent K-line / a-stock-data compatible route"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "open": 14.0,
-      "close": 14.91,
-      "high": 15.14,
+      "close": 15.08,
+      "high": 15.25,
       "low": 13.89,
-      "volume": 3321861.0,
+      "volume": 7406587.0,
       "source": "Tencent K-line / a-stock-data compatible route"
     }
   ],
   "monthly": [
-    {
-      "date": "2016-12-30",
-      "open": 5.415,
-      "close": 5.042,
-      "high": 5.473,
-      "low": 4.964,
-      "volume": 3051111.0,
-      "source": "Tencent K-line / a-stock-data compatible route"
-    },
     {
       "date": "2017-01-26",
       "open": 5.061,
@@ -7926,6 +7926,15 @@
       "high": 15.75,
       "low": 12.5,
       "volume": 38251411.0,
+      "source": "Tencent K-line / a-stock-data compatible route"
+    },
+    {
+      "date": "2026-12-02",
+      "open": 14.63,
+      "close": 15.08,
+      "high": 15.25,
+      "low": 14.47,
+      "volume": 4085119.0,
       "source": "Tencent K-line / a-stock-data compatible route"
     }
   ]
