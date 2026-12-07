@@ -2,17 +2,8 @@
   "code": "002185",
   "name": "华天科技",
   "source": "Tencent K-line / a-stock-data compatible route",
-  "updated": "2026-12-04T17:16:04.828303+00:00",
+  "updated": "2026-12-07T22:03:12.899064+00:00",
   "data": [
-    {
-      "date": "2024-10-31",
-      "open": 12.52,
-      "close": 13.65,
-      "high": 14.01,
-      "low": 12.47,
-      "volume": 5243496.0,
-      "source": "Tencent K-line / a-stock-data compatible route"
-    },
     {
       "date": "2024-11-01",
       "open": 13.32,
@@ -4503,18 +4494,18 @@
       "low": 14.16,
       "volume": 1818298.0,
       "source": "Tencent K-line / a-stock-data compatible route"
+    },
+    {
+      "date": "2026-12-07",
+      "open": 14.0,
+      "close": 13.71,
+      "high": 14.38,
+      "low": 13.61,
+      "volume": 1310535.0,
+      "source": "Tencent K-line / a-stock-data compatible route"
     }
   ],
   "weekly": [
-    {
-      "date": "2021-10-22",
-      "open": 12.627,
-      "close": 12.587,
-      "high": 12.777,
-      "low": 12.287,
-      "volume": 2198799.0,
-      "source": "Tencent K-line / a-stock-data compatible route"
-    },
     {
       "date": "2021-10-29",
       "open": 12.487,
@@ -6845,6 +6836,15 @@
       "low": 13.89,
       "volume": 11009811.0,
       "source": "Tencent K-line / a-stock-data compatible route"
+    },
+    {
+      "date": "2026-12-07",
+      "open": 14.0,
+      "close": 13.71,
+      "high": 14.38,
+      "low": 13.61,
+      "volume": 1310535.0,
+      "source": "Tencent K-line / a-stock-data compatible route"
     }
   ],
   "monthly": [
@@ -7920,12 +7920,12 @@
       "source": "Tencent K-line / a-stock-data compatible route"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "open": 14.63,
-      "close": 14.17,
+      "close": 13.71,
       "high": 15.25,
-      "low": 14.16,
-      "volume": 7687950.0,
+      "low": 13.61,
+      "volume": 8998485.0,
       "source": "Tencent K-line / a-stock-data compatible route"
     }
   ]
